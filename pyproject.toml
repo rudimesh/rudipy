@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rudipy"
+version = "0.1.0"
+description = "Rudipy configured for the v0-1-0 Rudicore build"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["pyserial"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "LICENSES/*.txt"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
